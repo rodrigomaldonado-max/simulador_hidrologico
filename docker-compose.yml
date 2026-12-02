@@ -1,0 +1,12 @@
+services:
+  simulador:
+    build: .
+    container_name: simulador_hidrologico
+    ports:
+      - "8080:8080"
+    volumes:
+      - datos_hidrologia:/data
+    restart: unless-stopped
+
+volumes:
+  datos_hidrologia:
